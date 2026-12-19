@@ -1,0 +1,45 @@
+manifest.json
+  s_342657cfaa1128::t_77d05405c72e5a 1-12
+.github/workflows/release.yml
+  s_342657cfaa1128::t_77d05405c72e5a 1-24
+tests/toolbox.test.js
+  s_342657cfaa1128::t_77d05405c72e5a 1-79
+.gitignore
+  s_342657cfaa1128::t_77d05405c72e5a 1-2
+build.js
+  s_342657cfaa1128::t_77d05405c72e5a 1-12
+LICENSE
+  s_342657cfaa1128::t_77d05405c72e5a 1-21
+main.jsx
+  s_342657cfaa1128::t_77d05405c72e5a 1-250
+styles.css
+  s_342657cfaa1128::t_77d05405c72e5a 1-20
+skills/yc-toolbox/SKILL.md
+  s_342657cfaa1128::t_77d05405c72e5a 1-10
+tests/toolbox-cli.test.js
+  s_342657cfaa1128::t_77d05405c72e5a 1-27
+scripts/yc-toolbox.mjs
+  s_342657cfaa1128::t_77d05405c72e5a 1-107
+README.md
+  s_342657cfaa1128::t_77d05405c72e5a 1-22
+package.json
+  s_342657cfaa1128::t_77d05405c72e5a 1-16
+package-lock.json
+  s_342657cfaa1128::t_6b3e09e1a6d408 1-1089
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "42914c6915b335ab59c27b00c0c00ab90bc84792",
+  "prompts": {},
+  "sessions": {
+    "s_342657cfaa1128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28c45-6acb-7461-8d80-631a768118a2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "lijinhai255 <47961590+lijinhai255@users.noreply.github.com>"
+    }
+  }
+}
